@@ -1,0 +1,4 @@
+GitHub SSH connection test
+
+Created by Codex on 2026-09-25.
+This file confirms that this computer can push to this repository using SSH.
